@@ -9,6 +9,7 @@ urlpatterns = [
 
     # path for login
     path(route='login', view=views.login_user, name='login'),
+    path(route='logout', view=views.login_user, name='logout'),
 
 
     # path for dealer reviews view
